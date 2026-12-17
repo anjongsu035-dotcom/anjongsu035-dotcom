@@ -1,16 +1,83 @@
-## Hi there 👋
+# 안녕하세요, 안종수입니다. (JongSoo An)
 
-<!--
-**anjongsu035-dotcom/anjongsu035-dotcom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AX 서비스 기획 · 데이터 기반 문제 해결 · AI 서비스 구현**
 
-Here are some ideas to get you started:
+> 문제의 본질을 탐구하고, 기술을 실질적인 가치로 연결합니다.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+고객의 문제를 발견하고, 데이터로 판단하며, 기술로 검증하는 서비스 기획자를 지향합니다.  
+KT AIVLE School DX 트랙에서 데이터 분석, 생성형 AI 서비스 프로토타입, AWS 인프라 및 운영 검증을 경험했습니다.
+
+## 핵심 역량
+
+| 문제 정의 | 데이터 기반 판단 | 사용자 중심 설계 | 실행 및 검증 |
+| :--- | :--- | :--- | :--- |
+| 고객과 운영자의 문제 및 KPI 설정 | EDA·상관분석·모델 평가 | 사용자 흐름 및 UI/UX 설계 | API 테스트·장애 복구·클라우드 운영 |
+
+## 대표 프로젝트
+
+### 01. PhotoCare — 무인 사진관 AI 환불 판정 자동화
+
+고객이 QR로 제출한 신고와 증빙 사진을 AI로 분석하고, RAG로 검색한 환불 정책에 따라 판정하는 팀 프로토타입입니다. 판단이 어려운 신고는 점주에게 검토를 요청합니다.
+
+- **개인 기여:** Cognito 점주 인증 및 접근 권한 검증, DynamoDB Streams·SQS·Lambda 비동기 처리, SNS·CloudWatch 운영 관리
+- **구현 및 검증:** Lambda 5개 담당, SQS 4개 및 DLQ 4개 구성, 실패 신고 1건 재처리와 알림 수신 확인
+- **API 검증:** 개발자 도구에서 JWT를 포함한 요청을 직접 호출하여 본인 매장 조회(200), 미인증(401), 타 매장 접근(403)을 확인
+- **팀 비용 추정:** 월 신고 500건 기준 EC2 대비 서버리스 약 93.6% 운영비 절감 추정 (실제 청구액 아님)
+
+기획 목표와 실측 검증을 구분합니다. 환불은 결제사 연동 없이 모의 처리한 교육용 프로젝트입니다.
+
+`AWS` `Cognito` `Lambda` `DynamoDB` `SQS` `SNS` `CloudWatch` `JavaScript`
+
+### 02. AIVLE AI 학습도우미 — 교육 문서 기반 RAG 서비스
+
+분산된 교육 자료와 수료생 경험을 바탕으로 학습자가 AI 답변과 근거를 한 화면에서 찾을 수 있도록 설계했습니다.
+
+- **개인 기여:** UI/UX 설계, Streamlit·CSS 화면 구현, ChromaDB와 GPT-4o mini를 활용한 기초 RAG 구현
+- **사용자 중심 설계:** 왼쪽 요약 및 오른쪽 상세 답변·출처, 학습 단계별 추천 질문 제공
+- **팀 공동 작업:** 검색 고도화 및 추가 기능을 서비스 화면에 통합
+
+`Python` `Streamlit` `CSS` `ChromaDB` `GPT-4o mini`
+
+[프로젝트 코드 저장소 보기](https://github.com/anjongsu035-dotcom/my-streamlit-app)
+
+### 03. 불법 주정차 분석 — 공공데이터 기반 문제 정의
+
+주차장 거리 중심 가설을 재검토하고, 서초구 생활인구와 불법 주정차 단속 건수의 관계를 분석했습니다.
+
+- **개인 기여:** 팀장으로 분석 방향을 조율하고 생활인구 상관분석 수행
+- **분석 규모:** 팀 원자료 441,782건, 상관분석 단위 18개 행정동
+- **분석 결과:** Pearson 상관계수 0.749, p-value 0.0004
+- **제안:** 생활인구가 많은 지역부터 주차장 접근성과 단속 빈도를 함께 점검
+
+단속 자료(2022~2024년)와 생활인구 자료(2025년 9월)의 시점 차이가 있어 인과관계로 해석하지 않았습니다.
+
+`Python` `Pandas` `EDA` `통계 분석`
+
+## 그 밖의 프로젝트
+
+| 프로젝트 | 개인 담당 업무 | 팀 결과 |
+| :--- | :--- | :--- |
+| AWS 인프라 구축 | 팀 리딩, API 설계 및 비용·검증 기준 검토 | 장애 시험 900회 중 889회 정상 응답 |
+| AI 개인비서 | Streamlit·Plotly 기반 CSV 업로드 및 시각화 | 도구 호출형 프로토타입 |
+| 초전도체 예측 | 도메인 조사, 모델 비교 및 임계값 검토 | 회귀 Test RMSE 12.64K |
+| 쌀 와플 제품 기획 | 6인 팀장, 원가·가격·포장·홍보·판매 조율 | 축제 하루 129명 판매, 팀 매출 약 70만 원 |
+
+## 활용 기술
+
+| 분야 | 프로젝트 활용 경험 |
+| :--- | :--- |
+| 서비스 기획 | 문제 정의, 사용자 흐름, KPI, 검증 기준, 비용 비교 |
+| 데이터 분석 | Python, Pandas, EDA, 통계 분석, 모델 평가 |
+| AI 서비스 | LLM API, RAG, ChromaDB, Streamlit, Plotly |
+| 클라우드 운영 | AWS Cognito, API Gateway, Lambda, DynamoDB, SQS, SNS, CloudWatch |
+| API 및 협업 | JavaScript, REST API, FastAPI, Swagger, IDD, 테스트·장애 대응 |
+
+## 학력 및 교육
+
+- KT AIVLE School 10기 DX 컨설턴트 트랙
+- 호서대학교 식품영양학과 졸업
+- 데이터분석 준전문가(ADsP), 영양사 면허
+
+---
+
+팀 프로젝트에서 맡은 개인 역할과 공동 성과를 구분하여 기록합니다. 프로젝트별 공개 가능한 구현 자료와 검증 기록을 정리하고 있습니다.
